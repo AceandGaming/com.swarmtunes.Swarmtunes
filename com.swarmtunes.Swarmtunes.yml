@@ -48,7 +48,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/AceandGaming/swarmtunes-client.git
-        commit: b417e655206348246e788705f0b1dad1054c5262
+        commit: ff8a38cd1b73d4a681c18ddcbb49f1262b3a1378
 
       - cargo-sources.json
       - node-sources.json
