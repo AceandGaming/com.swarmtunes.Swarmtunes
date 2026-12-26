@@ -1,13 +1,6 @@
 [
     {
         "type": "file",
-        "url": "https://registry.npmjs.org/@aceandgaming/swarmfm-api/-/swarmfm-api-1.1.3.tgz",
-        "sha512": "4edf6dd69784d90287e4f4246fbdeaeafa65a18ac349bfb154e60aa08f23470cd9e23988e00a944202e5bca729ded5588d693ec4e72a8cdb610f55c705af496d",
-        "dest-filename": "6dd69784d90287e4f4246fbdeaeafa65a18ac349bfb154e60aa08f23470cd9e23988e00a944202e5bca729ded5588d693ec4e72a8cdb610f55c705af496d",
-        "dest": "flatpak-node/npm-cache/_cacache/content-v2/sha512/4e/df"
-    },
-    {
-        "type": "file",
         "url": "https://registry.npmjs.org/@cacheable/memory/-/memory-2.2.2.tgz",
         "sha512": "de155f22abf4cc1e96e93985412fcee6a258e46fcf1e92055a7f7b549b28e26fc686342b6b75f93f0afb493d5ed901f92345c1542639e482b866f68ffc73b5ab",
         "dest-filename": "5f22abf4cc1e96e93985412fcee6a258e46fcf1e92055a7f7b549b28e26fc686342b6b75f93f0afb493d5ed901f92345c1542639e482b866f68ffc73b5ab",
@@ -2512,12 +2505,6 @@
         "contents": "bf284cf21ae258e23b3def8d813ed0f2fead4965\t{\"key\": \"make-fetch-happen:request-cache:https://registry.npmjs.org/@sveltejs/load-config/-/load-config-0.2.3.tgz\", \"integrity\": \"sha512-VT3qmUb8pRV2QrZjd8iAmtg8lf4W0TIjZbvXtz5MKei/q96teWZgGJyyidJzOjzZzvdq616eSRVeMYIQChUTAQ==\", \"time\": 0, \"size\": 5921, \"metadata\": {\"url\": \"https://registry.npmjs.org/@sveltejs/load-config/-/load-config-0.2.3.tgz\", \"reqHeaders\": {}, \"resHeaders\": {}}}",
         "dest-filename": "c849cc39ad90718982a0c702be9c9ccbbc7a293596c61d6b8c5d68fe92fe",
         "dest": "flatpak-node/npm-cache/_cacache/index-v5/8e/c4"
-    },
-    {
-        "type": "inline",
-        "contents": "c0ad9b06703f07001b234b353fafec1999eb7b19\t{\"key\": \"make-fetch-happen:request-cache:https://registry.npmjs.org/@aceandgaming/swarmfm-api/-/swarmfm-api-1.1.3.tgz\", \"integrity\": \"sha512-Tt9t1peE2QKH5PQkb73q6vploYrDSb+xVOYKoI8jRwzZ4jmI4AqUQgLlvKcp3tVYjWk+xOcqjNthD1XHBa9JbQ==\", \"time\": 0, \"size\": 3962, \"metadata\": {\"url\": \"https://registry.npmjs.org/@aceandgaming/swarmfm-api/-/swarmfm-api-1.1.3.tgz\", \"reqHeaders\": {}, \"resHeaders\": {}}}",
-        "dest-filename": "df63d5a3d4a25f5aa8e54fc8c6443edfe960fe348080e770915e19b267b9",
-        "dest": "flatpak-node/npm-cache/_cacache/index-v5/aa/53"
     },
     {
         "type": "inline",
