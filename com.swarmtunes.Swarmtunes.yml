@@ -14,6 +14,8 @@ finish-args:
   - --share=network
   - --socket=pulseaudio
   - --filesystem=xdg-run/discord-ipc-0
+  - --talk-name=org.kde.StatusNotifierWatcher
+  - --filesystem=xdg-run/tray-icon:create
 
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.node26
@@ -27,6 +29,8 @@ build-options:
     npm_config_offline: "true"
 
 modules:
+  - shared-modules/libayatana-appindicator/libayatana-appindicator-gtk3.json
+
   - name: swarmtunes
     buildsystem: simple
 
@@ -48,7 +52,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/AceandGaming/swarmtunes-client.git
-        commit: 70027eca804a155f5c70fc2a92f1abbc8f927534
+        commit: bfa3fba7f4a371009bbb008ad161f8cec517c79e
 
       - cargo-sources.json
       - node-sources.json
